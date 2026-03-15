@@ -1,0 +1,29 @@
+POST http://localhost:5000/tasks
+Content-Type: application/json
+
+{
+  "body": "Learn Express deeply",
+  "deadline": "2026-05-01"
+}
+
+###
+
+GET http://localhost:5000/tasks
+
+###
+
+GET http://localhost:5000/tasks/ID_HERE
+
+###
+
+PATCH http://localhost:5000/tasks/ID_HERE
+Content-Type: application/json
+
+{
+  "isDone": true
+}
+
+###
+
+DELETE http://localhost:5000/tasks/ID_HERE
+
